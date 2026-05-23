@@ -1,0 +1,6 @@
+{
+  "name": "Student Allocation 2026",
+  "description": "Student allocation checking application with real-time Firebase syncing, authentication, filtering, and live statistics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
